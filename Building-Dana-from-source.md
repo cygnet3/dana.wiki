@@ -16,12 +16,30 @@ Although we offer pre-built APK's for Android, here are some instructions to bui
     - `sudo pacman -S just` / `sudo apt install just`
 
 
-### Building
+### Building for Android
 
-After installing the requirements, executing the command
+After installing the requirements, plug in your Android phone and enable debugging mode. Then execute
+
+```
+fvm flutter devices
+```
+
+Check to make sure your phone is on this list. If your phone is visible, execute
 
 ```
 just
 ```
 
 should take care of the rest.
+
+### Building for Linux
+
+Linux requires basically the same setup, except you don't need the Android SDK. After installing the requirements, execute
+
+```
+just
+```
+
+### Building for other platforms
+
+Other platforms (Windows/macOS/iOS) should also be possible, but we haven't tried this ourselves. I suspect you will just need to run `just` again and it should hopefully work.

@@ -2,8 +2,8 @@ Although we offer pre-built APK's for Android, here are some instructions to bui
 
 ### Requirements:
 
-- fvm (or flutter)
-    - We recommend fvm for consistency
+- fvm 
+    - You can also use flutter directly, but for consistency we recommend using fvm
 - the rust toolchain (installed via rustup)
     - Installing rust through Homebrew or other package managers may lead to issues with Cargokit
 - flutter_rust_bridge_codegen

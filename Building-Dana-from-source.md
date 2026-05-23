@@ -8,7 +8,7 @@ Although we offer pre-built APK's for Android, here are some instructions to bui
     - Installing rust through Homebrew or other package managers may lead to issues with Cargokit
 - flutter_rust_bridge_codegen
     - After installing the rust toolchain, this can be installed using `cargo install flutter_rust_bridge_codegen`
-- `just`
+- just
     - Not strictly required, you can also manually execute the commands from the justfile
 
 

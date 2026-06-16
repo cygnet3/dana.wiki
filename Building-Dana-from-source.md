@@ -27,7 +27,8 @@ fvm flutter devices
 Check to make sure your phone is on this list. If your phone is visible, execute
 
 ```
-just
+just prepare
+just run
 ```
 
 should take care of the rest.
@@ -37,7 +38,8 @@ should take care of the rest.
 Linux requires basically the same setup, except you don't need the Android SDK. After installing the requirements, execute
 
 ```
-just
+just prepare
+just run
 ```
 
 ### Building for other platforms

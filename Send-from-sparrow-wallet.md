@@ -2,7 +2,7 @@
 
 Dana wallet users have their Dana address that they can use to receive funds.
 Sending from one Dana user to another is very straightforward.
-See our 'How to use Contacts' page for more info on this.
+See [Send to Contcts](Send-to-contact) for more info on this.
 
 However, outside of Dana, not many wallet support sending to Dana addresses.
 One of the few wallets that does, however, is Sparrow wallet.

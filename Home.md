@@ -4,8 +4,10 @@ Welcome to the dana wiki!
 
 - Explainers
   - [What are Dana addresses](What-are-Dana-addresses)
+- Walkthoughs
+  - [How to send from Sparrow wallet to Dana](Send-from-sparrow-wallet)
+  - [How to send to a Contact](Send-to-contact)
 - Technical Guides
   - [F-droid repository](F%E2%80%90droid-repository)
   - [Building Dana from source](Building-Dana-from-source)
   - [Test Dana on Signet](Test-Dana-on-Signet)
-  - [How to send from Sparrow wallet to Dana](Send-from-sparrow-wallet)

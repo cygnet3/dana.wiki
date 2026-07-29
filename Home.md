@@ -2,6 +2,9 @@ Welcome to the dana wiki!
 
 ### Table of Contents
 
-- [F-droid repository](F%E2%80%90droid-repository)
-- [Building Dana from source](Building-Dana-from-source)
-- [Test Dana on Signet](Test-Dana-on-Signet)
+- Explainers
+  - [What are Dana addresses](/What-are-Dana-addresses)
+- Technical Guides
+  - [F-droid repository](F%E2%80%90droid-repository)
+  - [Building Dana from source](Building-Dana-from-source)
+  - [Test Dana on Signet](Test-Dana-on-Signet)

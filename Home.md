@@ -4,7 +4,7 @@ Welcome to the dana wiki!
 
 - Explainers
   - [What are Dana addresses](What-are-Dana-addresses)
-- Walkthoughs
+- Walkthroughs
   - [How to send from Sparrow wallet to Dana](How-to-send-from-Sparrow-wallet-to-Dana)
   - [How to send to a Contact](How-to-send-to-a-contact)
 - Technical Guides

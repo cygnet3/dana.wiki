@@ -1,5 +1,3 @@
-# What are Dana addresses
-
 Although Dana is a silent payments wallet, you might be surprised that the Silent Payment address is actually fairly hidden.
 Instead, the primary way a user can identify themselves to receive payments is by sharing their 'Dana address'.
 Dana addresses have the form of `username@danawallet.app`.

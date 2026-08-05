@@ -1,5 +1,3 @@
-# How to send to a contact
-
 Whereas regular Bitcoin wallets have a payment experience centered around copying and pasting addresses, Dana attempts to make the payment experience revolve around interacting with contacts, stored in a contact list.
 
 A good analogy for this difference is with phone numbers.

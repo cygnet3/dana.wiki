@@ -6,6 +6,7 @@ Welcome to the dana wiki!
   - [What are Dana addresses](What-are-Dana-addresses)
 - Walkthroughs
   - [How to send from Sparrow wallet to Dana](How-to-send-from-Sparrow-wallet-to-Dana)
+  - [How to send from BlueWallet to Dana](How-to-send-from-BlueWallet)
   - [How to send to a Contact](How-to-send-to-a-contact)
 - Technical Guides
   - [F-droid repository](F%E2%80%90droid-repository)

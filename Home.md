@@ -4,6 +4,7 @@ Welcome to the dana wiki!
 
 - Explainers
   - [What are Dana addresses](What-are-Dana-addresses)
+  - [What are static addresses](What-are-static-addresses)
 - Walkthroughs
   - [How to send from Sparrow wallet to Dana](How-to-send-from-Sparrow-wallet-to-Dana)
   - [How to send from BlueWallet to Dana](How-to-send-from-BlueWallet)
